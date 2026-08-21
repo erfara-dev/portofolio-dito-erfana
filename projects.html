@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Proyek — Dito Erfana</title>
+<meta name="description" content="Kumpulan latihan dan proyek web sederhana Dito Erfana menggunakan HTML, CSS, JavaScript, PHP, dan dasar Laravel."/>
+<link rel="stylesheet" href="assets/style.css"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="assets/tailwind-config.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Montserrat:wght@100..900&display=swap" rel="stylesheet"/>
+</head>
+<body class="bg-background font-body-md text-on-surface antialiased">
+
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl border-b border-surface-container-high">
+<div class="h-20 max-w-[1280px] mx-auto px-margin-mobile lg:px-gutter flex items-center justify-between">
+<a href="index.html" class="flex items-center gap-2">
+<div class="w-8 h-8 bg-primary-container flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[20px]">polymer</span></div>
+<span class="font-headline-md text-headline-md text-on-surface tracking-tighter">DITO ERFANA</span>
+</a>
+<nav class="hidden md:flex items-center gap-8 h-full">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors py-2" href="index.html">BERANDA</a>
+<a class="font-label-caps text-label-caps transition-colors py-2 text-primary-container border-b-2 border-primary-container" href="projects.html">PROYEK</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors py-2" href="about.html">TENTANG</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors py-2" href="contact.html">KONTAK</a>
+</nav>
+<div class="flex items-center gap-4">
+<a href="contact.html" class="hidden md:flex items-center px-4 py-2 bg-primary-container text-on-primary font-button-text text-button-text transition-transform active:scale-95">HUBUNGI SAYA</a>
+<button id="menu-btn" class="md:hidden w-8 h-8 flex items-center justify-center text-on-surface" aria-label="Buka menu"><span class="material-symbols-outlined">menu</span></button>
+</div>
+</div>
+<div id="mobile-menu" class="hidden md:hidden flex-col bg-surface border-t border-surface-container-high px-margin-mobile py-6 gap-5">
+<a class="font-label-caps text-label-caps text-on-surface-variant" href="index.html">BERANDA</a>
+<a class="font-label-caps text-label-caps text-primary-container" href="projects.html">PROYEK</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant" href="about.html">TENTANG</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant" href="contact.html">KONTAK</a>
+</div>
+</header>
+
+<main class="w-full pt-20 bg-background">
+<div class="max-w-container-max mx-auto px-margin-mobile lg:px-gutter py-section-padding-mobile lg:py-section-padding-desktop">
+
+<div class="flex items-center gap-4 mb-3">
+<div class="h-[1px] w-12 bg-primary"></div>
+<span class="font-label-caps text-label-caps text-primary tracking-widest uppercase">Karya & Studi Kasus</span>
+</div>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface leading-tight mb-4">Galeri Proyek</h1>
+<p class="text-on-surface-variant max-w-2xl text-body-lg mb-14">Berikut adalah beberapa latihan dan proyek web sederhana yang saya kerjakan sambil mempelajari front-end, PHP, dan dasar-dasar Laravel.</p>
+
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+<div class="group border border-surface-container-high hover:border-primary transition-colors">
+<div class="w-full h-64 bg-surface-container-high flex items-center justify-center">
+<img src="assets/images/image.png" alt="Tampilan Website VoliBooking" class="w-full h-full object-cover"/>
+</div>
+<div class="p-6 flex flex-col gap-3">
+<span class="inline-block w-fit px-2 py-1 bg-primary-container text-on-primary font-label-caps text-[11px] tracking-widest uppercase">PHP Native / Booking</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Website Volibooking</h3>
+<p class="text-on-surface-variant text-sm">Website booking lapangan Voli sederhana yang dibuat dengan PHP Native. Pengguna dapat melihat jadwal, memilih waktu, dan mengirim reservasi.</p>
+<div class="flex flex-wrap gap-2 mt-2">
+<span class="px-2 py-1 bg-surface-container-high text-on-surface-variant text-xs">PHP Native</span>
+<span class="px-2 py-1 bg-surface-container-high text-on-surface-variant text-xs">Blade</span>
+<span class="px-2 py-1 bg-surface-container-high text-on-surface-variant text-xs">Tailwind CSS</span>
+<span class="px-2 py-1 bg-surface-container-high text-on-surface-variant text-xs">MySQL</span>
+</div>
+</div>
+</div>
+
+<div class="group border border-surface-container-high hover:border-primary transition-colors">
+<div class="w-full h-64 bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant text-[56px]">dashboard</span>
+</div>
+<div class="p-6 flex flex-col gap-3">
+<span class="inline-block w-fit px-2 py-1 bg-primary-container text-on-primary font-label-caps text-[11px] tracking-widest uppercase">Latihan / Dashboard</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Dashboard Data Sederhana</h3>
+<p class="text-on-surface-variant text-sm">Latihan membuat halaman dashboard untuk menampilkan data sederhana dengan tampilan yang rapi dan mudah dibaca.</p>
+<div class="flex flex-wrap gap-2 mt-2">
+<span class="px-2 py-1 bg-surface-container-high text-on-surface-variant text-xs">PHP Dasar</span>
+<span class="px-2 py-1 bg-surface-container-high text-on-surface-variant text-xs">Livewire</span>
+<span class="px-2 py-1 bg-surface-container-high text-on-surface-variant text-xs">Alpine.js</span>
+<span class="px-2 py-1 bg-surface-container-high text-on-surface-variant text-xs">Chart.js</span>
+</div>
+</div>
+</div>
+
+<div class="group border border-surface-container-high hover:border-primary transition-colors">
+<div class="w-full h-64 bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant text-[56px]">business_center</span>
+</div>
+<div class="p-6 flex flex-col gap-3">
+<span class="inline-block w-fit px-2 py-1 bg-primary-container text-on-primary font-label-caps text-[11px] tracking-widest uppercase">Latihan / Company Profile</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Website Profil Sederhana</h3>
+<p class="text-on-surface-variant text-sm">Latihan membuat halaman profil dengan beberapa bagian informasi dan desain responsif untuk berbagai ukuran layar.</p>
+<div class="flex flex-wrap gap-2 mt-2">
+<span class="px-2 py-1 bg-surface-container-high text-on-surface-variant text-xs">PHP Dasar</span>
+<span class="px-2 py-1 bg-surface-container-high text-on-surface-variant text-xs">Blade</span>
+<span class="px-2 py-1 bg-surface-container-high text-on-surface-variant text-xs">Tailwind CSS</span>
+</div>
+</div>
+</div>
+
+<div class="group border border-surface-container-high hover:border-primary transition-colors">
+<div class="w-full h-64 bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant text-[56px]">event_available</span>
+</div>
+<div class="p-6 flex flex-col gap-3">
+<span class="inline-block w-fit px-2 py-1 bg-primary-container text-on-primary font-label-caps text-[11px] tracking-widest uppercase">Latihan / Web App</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Form Booking Sederhana</h3>
+<p class="text-on-surface-variant text-sm">Latihan membuat form pemesanan dengan validasi dasar menggunakan HTML, CSS, JavaScript, dan PHP.</p>
+<div class="flex flex-wrap gap-2 mt-2">
+<span class="px-2 py-1 bg-surface-container-high text-on-surface-variant text-xs">PHP Dasar</span>
+<span class="px-2 py-1 bg-surface-container-high text-on-surface-variant text-xs">Alpine.js</span>
+<span class="px-2 py-1 bg-surface-container-high text-on-surface-variant text-xs">MySQL</span>
+</div>
+</div>
+</div>
+
+</div>
+
+<p class="text-on-surface-variant text-sm mt-12">Ingin lihat detail teknis atau demo salah satu proyek di atas? <a href="contact.html" class="text-primary hover:underline">Hubungi saya langsung</a>.</p>
+
+</div>
+</main>
+
+<footer class="w-full bg-surface-container-lowest py-section-padding-mobile border-t border-surface-container-high">
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-gutter flex flex-col md:flex-row justify-between items-start gap-12">
+<div class="max-w-xs">
+<div class="font-headline-md text-headline-md text-primary mb-4">DITO ERFANA</div>
+<p class="text-on-surface-variant font-body-md text-body-md">Portofolio pembelajaran web dengan fokus pada HTML, CSS, JavaScript, PHP, dan dasar Laravel.</p>
+</div>
+<div class="grid grid-cols-2 gap-16">
+<div class="flex flex-col gap-4">
+<span class="font-label-caps text-label-caps text-on-surface">NAVIGASI</span>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-sm" href="index.html">Beranda</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-sm" href="projects.html">Proyek</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-sm" href="about.html">Tentang</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label-caps text-label-caps text-on-surface">TERHUBUNG</span>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-sm" href="https://linkedin.com/in/ditoerfana" target="_blank" rel="noopener">LinkedIn</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-sm" href="https://github.com/ditoerfana" target="_blank" rel="noopener">GitHub</a>
+</div>
+</div>
+</div>
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-gutter mt-16 pt-8 border-t border-surface-container-high text-on-tertiary-fixed-variant text-xs">© 2026 DITO ERFANA. SELURUH HAK CIPTA DILINDUNGI.</div>
+</footer>
+
+<button id="scroll-top-btn" class="fixed bottom-8 right-8 w-12 h-12 bg-primary-container text-on-primary flex items-center justify-center shadow-lg transition-transform hover:-translate-y-1" aria-label="Kembali ke atas"><span class="material-symbols-outlined">arrow_upward</span></button>
+
+<script src="assets/main.js"></script>
+</body>
+</html>
